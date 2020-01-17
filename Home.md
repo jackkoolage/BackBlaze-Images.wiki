@@ -21,7 +21,7 @@
 1. Thumbnail for website
 1. Hotlink for forums
 1. Hotlink for website
-* output example: 
+* output example: <br>
 without masking  `https://f002.backblazeb2.com/file/xxxx/001.jpg`
 with masking  `https://res.cloudinary.com/dj8ztogqd/image/upload/BackBlazeImages_v1_019/xxxx/001.jpg`
 
