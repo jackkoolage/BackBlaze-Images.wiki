@@ -4,7 +4,7 @@
 * [x] [proxy supports](https://i.postimg.cc/DzVMhP69/Media-Fire-Images-jr7-Lp-MRLp-I.png)
 * [x] [uploading progress tracking](https://i.postimg.cc/7ZQqndxg/Media-Fire-Images-advhh-KIFO3.png)
 * [x] [reupload images to 20+ image sharing services](https://i.postimg.cc/pLKmGP6D/ure-Wiz847.png)
-* [x] Url masking and CDN [cdn](https://i.postimg.cc/KcBKjpzX/Back-Blaze-Images-Erthy-B3-VHT.png)
+* [x] [Url masking and CDN](https://i.postimg.cc/KcBKjpzX/Back-Blaze-Images-Erthy-B3-VHT.png)
 * [x] [multi image upload ](https://i.postimg.cc/Xv7ZGjGg/Media-Fire-Images-6-RSk.png)
 * [x] [drag n drop upload](https://i.postimg.cc/RhHrgH8L/Media-Fire-Images-Yo-Hv6mb-PPO.png)
 * [x] [thumbnails supported](https://github.com/jackkoolage/MediaFire-Images/wiki/thumbnails)
@@ -21,6 +21,8 @@
 1. Thumbnail for website
 1. Hotlink for forums
 1. Hotlink for website
-* output example: without masking  `http://www.mediafire.com/convkey/89a0f77e/1wdr2qtlscmtw4szg.jpg`
+* output example: 
+without masking  `https://f002.backblazeb2.com/file/xxxx/001.jpg`
+with masking  `https://res.cloudinary.com/dj8ztogqd/image/upload/BackBlazeImages_v1_019/xxxx/001.jpg`
 
 ![main](https://upload.vaa.red/i/bJkLD.png)
